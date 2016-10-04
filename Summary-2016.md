@@ -70,4 +70,4 @@ _(Ако има време)_ Ще покажем защо Go е считан з�
 
 Този документ е в процес на постоянно подобрение. Последната му версия може да бъде намерена на адрес: [https://github.com/fmi/go-lectures/wiki/Summary-2016](https://github.com/fmi/go-lectures/wiki/Summary-2016).
 
-![QR Barcode](http://i.imgur.com/Nhg3oLy.png)
+![QR Barcode](https://i.imgur.com/0GOYJNW.png)
